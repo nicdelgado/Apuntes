@@ -1,0 +1,11 @@
+[[redes]] [[OSI]]
+El modelo OSI no es mas que un estándar para los protocolos de red **(las reglas de comunicación para comunicar dos o mas ordenadores)**, lo que hace este modelo es agrupar estos protocolos en grupos específicos o capas.
+Cuando hacemos una solicitud desde nuestra máquina hacía otro servidor, esta recorre una gran camino ya sea por un cable de Ethernet o por el aire en caso de usemos el Wi-Fi, *pasando por nuestro proveedor de Internet, y por varios servidores hasta que por fin llega al destino*, y cuando el servidor al que nos estamos conectando envía una respuesta esta ruta se repite. En el modelo OSI, tendríamos 7 capas:
+### Capas en el modelo OSI
+1. **Capa Física** - Es la capa mas baja del modelo OSI, que se encarga de la transmisión de datos a través del medio físico de la red, como cables de cobre o fibra óptica.
+2. **Capa de Vinculo de Datos** - Esta capa se encarga de la transferencia confiable de datos entre dispositivos en la misma red. También proporciona funciones para la detección y corrección de errores en los datos transmitidos, acá operan dispositivos como los **Switches**.
+3. **Capa de Red** - La capa de rede se ocupa del enrutamiento de paquetes de datos a través de múltiples redes. Esta capa utiliza direcciones lógicas, como direcciones IP, para identificar dispositivos y rutas de red.
+4. **Capa de Transporte** - La capa de transporte se encarga de la entrega confiable de datos entre dispositivos finales, proporcionando servicios como el control de flujo y la corrección de errores.
+5. **Capa de Sesión** - Esta capa se encarga de establecer y mantener las sesiones de comunicación entre dispositivos. También proporciona servicios de gestión de sesiones, como la autenticación y la autorización.
+6. **Capa de Presentación** - La capa de presentación se encarga de la representación de datos, proporcionando funciones como la codificación y decodificación de datos, la compresión y el cifrado.
+7. **Capa de Aplicación** - La capa de aplicación proporciona servicios para aplicaciones de usuarios finales, como corre electrónico, navegadores web y transferencia de archivos.
