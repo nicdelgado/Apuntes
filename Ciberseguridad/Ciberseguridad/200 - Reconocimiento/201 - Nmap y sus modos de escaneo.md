@@ -1,4 +1,4 @@
-[[reconocimiento]] [[nmap]]
+[[reconocimiento]] [[nmap]] [[puertos]]
 Al momento de querer vulnerar un sistema, *una de las cosas que tenemos que hacer es verificar que puertos están abiertos*. En total, existen 65535 puertos, para escanear estos puertos haremos uso de la herramienta **nmap**, por defecto esta herramienta hace el escaneo mediante el protocolo TCP, aunque si no encontramos puertos por este protocolo, lo podemos cambiar mediante los parámetros.
 
 Cabe destacar, que los puertos pueden llegar a tener diferentes estados, **abierto, filtrado o cerrado**; de los puertos filtrados, corresponde a puertos que por diferentes reglas de firewall o de diferentes técnicas **nmap no es capaz de determinar si el puerto esta abierto**.

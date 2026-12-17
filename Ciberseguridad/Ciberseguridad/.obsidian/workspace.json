@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "200 - Reconocimiento/204 - Descriptores de Archivos para analizar puertos abiertos.md",
+                "file": "200 - Reconocimiento/206 - Enumeración de subdominios.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "204 - Descriptores de Archivos para analizar puertos abiertos"
+              "title": "206 - Enumeración de subdominios"
             }
           }
         ]
@@ -190,15 +190,17 @@
   },
   "active": "3e24881183221059",
   "lastOpenFiles": [
-    "200 - Reconocimiento/203 - Scripts y categorías para aplicar Reconocimiento.md",
-    "200 - Reconocimiento/204 - Descriptores de Archivos para analizar puertos abiertos.md",
-    "200 - Reconocimiento/201 - Nmap y sus modos de escaneo.md",
-    "200 - Reconocimiento/202 - Técnicas de evasión de Firewalls.md",
-    "Sin título.md",
+    "200 - Reconocimiento/205 - Descubrimiento de HOSTS.md",
+    "200 - Reconocimiento/206 - Enumeración de subdominios.md",
     "100 - Redes/102 - Direcciones MAC.md",
+    "100 - Redes/105 - Subnetting.md",
+    "200 - Reconocimiento/204 - Descriptores de Archivos para analizar puertos abiertos.md",
+    "200 - Reconocimiento/202 - Técnicas de evasión de Firewalls.md",
+    "200 - Reconocimiento/203 - Scripts y categorías para aplicar Reconocimiento.md",
+    "200 - Reconocimiento/201 - Nmap y sus modos de escaneo.md",
+    "Sin título.md",
     "100 - Redes/101 - Direcciones IP.md",
     "200 - Reconocimiento/dsf.md",
-    "100 - Redes/105 - Subnetting.md",
     "100 - Redes/103 - Protocolos Comunes (UDP, TCP).md",
     "200 - Reconocimiento",
     "100 - Redes/104 - Modelo OSI.md",
