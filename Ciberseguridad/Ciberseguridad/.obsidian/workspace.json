@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "200 - Reconocimiento/206 - Enumeración de subdominios.md",
+                "file": "200 - Reconocimiento/202 - Técnicas de evasión de Firewalls.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "206 - Enumeración de subdominios"
+              "title": "202 - Técnicas de evasión de Firewalls"
             }
           }
         ]
@@ -188,16 +188,22 @@
       "bases:Crear nueva base": false
     }
   },
-  "active": "3e24881183221059",
+  "active": "c388825443038313",
   "lastOpenFiles": [
+    "300 - Docker",
+    "200 - Reconocimiento/201 - Nmap y sus modos de escaneo.md",
+    "200 - Reconocimiento/202 - Técnicas de evasión de Firewalls.md",
+    "200 - Reconocimiento/203 - Scripts y categorías para aplicar Reconocimiento.md",
     "200 - Reconocimiento/205 - Descubrimiento de HOSTS.md",
+    "200 - Reconocimiento/211 - Identificación y Validación de la versión del OS.md",
+    "200 - Reconocimiento/210 - Google Dorks - Google Hacking.md",
+    "200 - Reconocimiento/209 - Enumeración de Archivos de una página web.md",
     "200 - Reconocimiento/206 - Enumeración de subdominios.md",
+    "200 - Reconocimiento/208 - Identificación de tecnologías de una página web.md",
+    "200 - Reconocimiento/207 - Brechas de Seguridad.md",
     "100 - Redes/102 - Direcciones MAC.md",
     "100 - Redes/105 - Subnetting.md",
     "200 - Reconocimiento/204 - Descriptores de Archivos para analizar puertos abiertos.md",
-    "200 - Reconocimiento/202 - Técnicas de evasión de Firewalls.md",
-    "200 - Reconocimiento/203 - Scripts y categorías para aplicar Reconocimiento.md",
-    "200 - Reconocimiento/201 - Nmap y sus modos de escaneo.md",
     "Sin título.md",
     "100 - Redes/101 - Direcciones IP.md",
     "200 - Reconocimiento/dsf.md",

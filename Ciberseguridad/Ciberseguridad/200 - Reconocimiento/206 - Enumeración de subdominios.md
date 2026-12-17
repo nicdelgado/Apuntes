@@ -1,4 +1,4 @@
-[[reconocimiento]] [[dominios]] [[subdominios]] [[gobuster]] [[wfuzz]] [[CRFR]] [[sublist3r]]
+[[reconocimiento]] [[dominios]] [[subdominios]] [[gobuster]] [[wfuzz]] [[CRFR]] [[sublist3r]] [[fuzzing]]
 ## Herramientas pasivas
 #### Herramienta CTFR
 Algo que podemos hacer nosotros es abusar de la transparencia del certificado SSL, ya que hay veces en las que podemos sacar información que puede llegar a ser de provecho, para esto nos sirve la siguiente herramienta: [https://github.com/UnaPibaGeek/ctfr](https://github.com/UnaPibaGeek/ctfr) y a través del parámetro `-d` de la herramienta vamos a indicar el dominio el cual queremos enumerar.
