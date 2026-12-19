@@ -1,0 +1,2 @@
+[[docker]]
+**Docker Compose** es una herramienta oficial de Docker para definir, configurar y ejecutar aplicaciones multicontenedor desde un único archivo YAML (normalmente `compose.yaml` o `docker-compose.yml`). En lugar de lanzar cada contenedor a mano con decenas de banderas de `docker run`, describes toda la pila (web, base de datos, caché, redes y volúmenes) y la levantas con un comando.
