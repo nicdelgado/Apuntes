@@ -1,4 +1,4 @@
-[[nmap]] [[reconocimiento]] [[scripts]]
+#nmap #reconocimiento #scripts
 
 La herramienta de nmap contiene múltiples scripts hechos en lua para aplicar reconocimiento, para esto lo que podemos hacer es usar el parámetro `-sC` **para lanzar un conjunto de scripts básicos de reconocimiento** y poder saber a que es a los que nos estamos enfrentando. Este parámetro no ejecuta todos los scripts, únicamente los mas relevantes e importantes.
 

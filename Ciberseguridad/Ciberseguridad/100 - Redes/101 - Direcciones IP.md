@@ -1,4 +1,4 @@
-[[redes]] [[IP]]
+#redes #IP
 ### ¿Qué es una dirección IP?
 Es una etiqueta numérica que identifica de manera lógica y jerárquica a una interfaz de la red de un dispositivo que este utilizando el protocolo de Internet, estos numeritos que encontramos no son mas que bits (0 y 1).
 #### Direcciones IPv4

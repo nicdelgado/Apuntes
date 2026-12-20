@@ -1,4 +1,4 @@
-[[redes]] [[subnetting]] [[IP]]
+#redes #subnetting #IP
 ### ¿Qué es una mascara de red?
 Es una valor de 32 bits en IPv4 que divide una dirección IP en dos partes: **la porción de red (que identifica la red o subred) y la porción de host (que identifica cada dispositivo dentro de esa red)**.
 > El subnetting como tal, consiste en dividir una red grande en otras subredes mas pequeñas, esto se debe realizar con mucho cuidado para no desaprovechar direcciones IPv4.

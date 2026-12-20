@@ -1,4 +1,4 @@
-[[redes]] [[MAC]]
+#redes #MAC
 ## ¿Qué es una dirección MAC?
 Es un identificador de 48 bits que corresponde de forma única a una tarjeta o dispositivo de red, se le conoce también como dirección física y es única para cada dispositivo (aunque herramientas que la permiten modificar).
 ![[Pasted image 20261128073614.png]]

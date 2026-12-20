@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "000 Python/002 - Conceptos Básicos/002.5 - String Formatting.md",
+                "file": "000 Python/002 - Conceptos Básicos/002.6 - Condicionales y Bucles.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "002.5 - String Formatting"
+              "title": "002.6 - Condicionales y Bucles"
             }
           }
         ]
@@ -188,8 +188,9 @@
   },
   "active": "cc85e42023fa7e3c",
   "lastOpenFiles": [
-    "000 Python/002 - Conceptos Básicos/002.4 - Operadores Básicos.md",
     "000 Python/002 - Conceptos Básicos/002.5 - String Formatting.md",
+    "000 Python/002 - Conceptos Básicos/002.6 - Condicionales y Bucles.md",
+    "000 Python/002 - Conceptos Básicos/002.4 - Operadores Básicos.md",
     "000 Python/002 - Conceptos Básicos/002.3 - Variables y tipos de datos.md",
     "000 Python/002 - Conceptos Básicos/002.2 - Shebang y convenios en Python.md",
     "Sin título.md",

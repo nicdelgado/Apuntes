@@ -1,4 +1,4 @@
-[[docker]] [[contenedores]]
+#docker #contenedores
 
 Una vez ya tengamos definido nuestro archivo Dockerfile vamos a poder crear nuestro contenedor, para ello **hacemos uso del comando `docker run`** y también haremos uso de los siguientes parámetros:
 - `-d` -> Dejar en segundo plano el contenedor, ya que vamos a querer ingresar a este.

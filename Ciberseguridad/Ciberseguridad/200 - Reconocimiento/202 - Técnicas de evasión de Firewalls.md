@@ -1,4 +1,4 @@
-[[reconocimiento]] [[firewall]] [[nmap]] [[puertos]]
+#reconocimiento #firewall #nmap #puertos 
 ## ¿Qué es un Firewall?
 Es un sistema de seguridad de red, que lo que hace es **supervisar y controlar el trafico de red entrante y saliente en función de reglas de seguridad predeterminadas**. 
 

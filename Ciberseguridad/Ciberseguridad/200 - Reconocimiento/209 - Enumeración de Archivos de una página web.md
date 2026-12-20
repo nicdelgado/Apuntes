@@ -1,4 +1,4 @@
-[[reconocimiento]] [[fuzzing]] [[wfuzz]] [[gobuster]] [[ffuf]]
+#reconocimiento #fuzzing #wfuzz #gobuster #ffuf
 ### Herramienta Gobuster
 En este caso vamos a hacer uso del comando **dir** que tiene la herramienta, para esto usamos el parámetro `-u` para indicar la URL y con `-w` vamos a indicar el diccionario para probar las rutas:
 ```bash

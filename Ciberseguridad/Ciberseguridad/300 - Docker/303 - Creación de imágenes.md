@@ -1,4 +1,4 @@
-[[docker]] [[images]]
+#docker #imagenes
 
 Una vez tengamos definido nuestro archivo Dockerfile **podemos hacer uso del comando `docker build` poder crear nuestra imagen**, para ello vamos a tener que hacer de los siguientes parámetros:
 - `-t` -> Para poner un nombre identificativo (todo en minusculas)

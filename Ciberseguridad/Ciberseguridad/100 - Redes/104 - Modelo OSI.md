@@ -1,4 +1,4 @@
-[[redes]] [[OSI]]
+#redes #OSI
 El modelo OSI no es mas que un estándar para los protocolos de red **(las reglas de comunicación para comunicar dos o mas ordenadores)**, lo que hace este modelo es agrupar estos protocolos en grupos específicos o capas.
 Cuando hacemos una solicitud desde nuestra máquina hacía otro servidor, esta recorre una gran camino ya sea por un cable de Ethernet o por el aire en caso de usemos el Wi-Fi, *pasando por nuestro proveedor de Internet, y por varios servidores hasta que por fin llega al destino*, y cuando el servidor al que nos estamos conectando envía una respuesta esta ruta se repite. En el modelo OSI, tendríamos 7 capas:
 ### Capas en el modelo OSI

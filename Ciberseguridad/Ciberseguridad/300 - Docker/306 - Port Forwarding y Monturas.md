@@ -1,4 +1,4 @@
-[[docker]] [[monturas]] [[port-forwarding]]
+#docker #monturas #port-forwarding
 ### Port Forwarding
 El port forwarding que también es conocido como reenvío de puertos, nos permite **redirigir el trafico en la red** desde un puerto especifico en el host a un puerto especifico en el contenedor. Esto nos permitirá *acceder a los servicios que se ejecutan dentro del contenedor desde el exterior*. Para esto tenemos que definir en el archivo Dockerfile que se va a exponer un puerto del contenedor, por ejemplo, el 80; *eso lo hacemos con EXPOSE*:
 ```Dockerfile

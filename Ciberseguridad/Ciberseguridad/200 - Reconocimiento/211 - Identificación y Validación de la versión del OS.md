@@ -1,4 +1,4 @@
-[[reconocimiento]] [[sistema-operativo]] [[nmap]]
+#reconocimiento #OS #nmap 
 ### Herramienta nmap
 Esta herramienta contiene un parámetro que es el `-O` el cual nos permite identificar el sistema operativo y su versión:
 ```bash

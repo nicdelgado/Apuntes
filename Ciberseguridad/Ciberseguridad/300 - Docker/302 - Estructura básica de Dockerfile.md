@@ -1,4 +1,4 @@
-[[docker]] [[estructura]] [[dockerfile]] [[images]]
+#docker #estructura #dockerfile #imagenes 
 Una imagen de docker no es mas que **un archivo que contiene todo lo necesario para que una aplicación se pueda ejecutar en un contenedor**, para esto se crea un archivo llamado *Dockerfile* que contiene todas las instrucciones para poder crear la imagen.
 
 **Las secciones mas comunes que debe contener este archivo son:**

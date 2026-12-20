@@ -1,4 +1,4 @@
-[[redes]] [[TCP]] [[UDP]] [[three-way-handshake]]
+#redes #TCP #UDP #three-way-handshake
 - TCP, es un protocolo orientado a conexiones, la gran mayoría de dispositivos lo utiliza para comunicarse por vía Internet, este protocolo **proporciona verificación de errores, además de garantizar la entregada de datos y de que lleguen en el orden en el que fueron enviados**.
 - UDP, es un protocolo sin conexión, a diferencia de TCP **no garantiza la entrega de datos, ni verifica los errores**, este protocolo envía datos constantemente al destinatario pero sin comprobar que este los reciba.
 

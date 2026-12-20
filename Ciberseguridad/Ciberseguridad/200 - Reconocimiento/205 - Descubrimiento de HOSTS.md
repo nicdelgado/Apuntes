@@ -1,4 +1,4 @@
-[[reconocimiento]] [[hosts]] [[arp]] [[icmp]]
+#reconocimiento #hosts #arp #icmp
 
 #### Herramienta nmap
 Una forma en la que podemos realizar el descubrimiento de hosts es haciendo uso de la herramienta `nmap` la cual a través del parámetro `-sn` le vamos a indicar una dirección IP junto a su mascara de red.

@@ -1,4 +1,4 @@
-[[docker]]
+#docker 
 Docker como tal es una herramienta de software que lo que nos permite es empaquetar aplicaciones en un formato que fácilmente que posteriormente pueda se desplegado en cualquier máquina.
 
 > **Docker** es una plataforma de **contenedores** de software que permite crear, distribuir y ejecutar aplicaciones en entornos aislados. Esto significa que se pueden empaquetar las aplicaciones con todas sus dependencias y configuraciones en un contenedor que se puede mover fácilmente de una máquina a otra, independientemente de la configuración del sistema operativo o del hardware.

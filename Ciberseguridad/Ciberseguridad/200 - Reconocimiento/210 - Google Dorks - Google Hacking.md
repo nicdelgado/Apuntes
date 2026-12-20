@@ -1,4 +1,4 @@
-[[reconocimiento]] [[dorks]] [[google]]
+#reconocimiento #dorks #google
 Cuando hablamos de google hacking a lo que nos referimos es a una técnica que utiliza operadores para filtrar información en el buscador de google:
 - **site:dominio.com** : Lo que hace este operador es que únicamente se nos muestre resultados que sean del dominio que hayamos puesto
 - **fyletype:txt** : Lo que hace es que nos muestra archivos con la extensión que hayamos dicho
