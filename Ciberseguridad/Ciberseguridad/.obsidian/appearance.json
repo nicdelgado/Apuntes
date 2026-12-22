@@ -1,7 +1,8 @@
 {
   "showRibbon": false,
-  "cssTheme": "Tokyo Night",
+  "cssTheme": "Obsidian gruvbox",
   "interfaceFontFamily": "Cartograph CF",
   "textFontFamily": "Cartograph CF",
-  "theme": "obsidian"
+  "theme": "obsidian",
+  "accentColor": ""
 }

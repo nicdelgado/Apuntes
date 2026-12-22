@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "400 - Enumeración de Servicios y Gestores de Contenido/2. CMS/408 - Enumeración de Magento.md",
-                "mode": "preview",
+                "file": "500 - Conceptos básicos de explotación/505 - Introducción a Burpsuite.md",
+                "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "408 - Enumeración de Magento"
+              "title": "505 - Introducción a Burpsuite"
             }
           }
         ]
@@ -99,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "100 - Redes/105 - Subnetting.md",
+                "file": "500 - Conceptos básicos de explotación/505 - Introducción a Burpsuite.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -118,7 +118,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "100 - Redes/105 - Subnetting.md",
+                "file": "500 - Conceptos básicos de explotación/505 - Introducción a Burpsuite.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -161,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "100 - Redes/105 - Subnetting.md",
+                "file": "500 - Conceptos básicos de explotación/505 - Introducción a Burpsuite.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -190,15 +190,26 @@
   },
   "active": "c6f71b55e7d4a46b",
   "lastOpenFiles": [
+    "500 - Conceptos básicos de explotación/504 - Enumeración del Sistema (OS-Linux).md",
+    "500 - Conceptos básicos de explotación/505 - Introducción a Burpsuite.md",
+    "200 - Reconocimiento/211 - Identificación y Validación de la versión del OS.md",
+    "200 - Reconocimiento/210 - Google Dorks - Google Hacking.md",
+    "200 - Reconocimiento/209 - Enumeración de Archivos de una página web.md",
+    "Herramienta.md",
+    "500 - Conceptos básicos de explotación/503 - Tipos de explotación (Manual y Automatizada).md",
+    "Sin título.md",
+    "500 - Conceptos básicos de explotación/502 - Tipos de payloads (Staged y Non-Staged).md",
+    "500 - Conceptos básicos de explotación/501 - Reverse Shell, Bind Shell y Forward Shell.md",
+    "400 - Enumeración de Servicios y Gestores de Contenido/2. CMS/405 - Enumeración de WordPress.md",
+    "400 - Enumeración de Servicios y Gestores de Contenido/2. CMS/406 - Enumeración de Joomla.md",
     "400 - Enumeración de Servicios y Gestores de Contenido/2. CMS/408 - Enumeración de Magento.md",
+    "500 - Conceptos básicos de explotación",
+    "400 - Enumeración de Servicios y Gestores de Contenido/2. CMS/407 - Enumeración de Drupal.md",
     "100 - Redes/105 - Subnetting.md",
     "100 - Redes/104 - Modelo OSI.md",
     "100 - Redes/103 - Protocolos Comunes (UDP, TCP).md",
     "100 - Redes/102 - Direcciones MAC.md",
     "100 - Redes/101 - Direcciones IP.md",
-    "200 - Reconocimiento/211 - Identificación y Validación de la versión del OS.md",
-    "200 - Reconocimiento/210 - Google Dorks - Google Hacking.md",
-    "200 - Reconocimiento/209 - Enumeración de Archivos de una página web.md",
     "200 - Reconocimiento/208 - Identificación de tecnologías de una página web.md",
     "200 - Reconocimiento/207 - Brechas de Seguridad.md",
     "200 - Reconocimiento/206 - Enumeración de subdominios.md",
@@ -206,16 +217,6 @@
     "200 - Reconocimiento/203 - Scripts y categorías para aplicar Reconocimiento.md",
     "200 - Reconocimiento/202 - Técnicas de evasión de Firewalls.md",
     "200 - Reconocimiento/201 - Nmap y sus modos de escaneo.md",
-    "300 - Docker/301 - Introducción a Docker.md",
-    "300 - Docker/302 - Estructura básica de Dockerfile.md",
-    "300 - Docker/303 - Creación de imágenes.md",
-    "300 - Docker/304 - Despliegue de un Contenedor.md",
-    "300 - Docker/305 - Gestión de Contenedores.md",
-    "300 - Docker/306 - Port Forwarding y Monturas.md",
-    "300 - Docker/307 - Docker Compose.md",
-    "400 - Enumeración de Servicios y Gestores de Contenido/1. Servicios/404 - Enumeración de SMB - SAMBA.md",
-    "400 - Enumeración de Servicios y Gestores de Contenido/1. Servicios/403 - Enumeración de HTTP y HTTPS.md",
-    "400 - Enumeración de Servicios y Gestores de Contenido/1. Servicios/402 - Enumeración de SSH.md",
     "400 - Enumeración de Servicios y Gestores de Contenido/2. CMS/images/Pasted image 20261220111413.png",
     "400 - Enumeración de Servicios y Gestores de Contenido/2. CMS/images",
     "400 - Enumeración de Servicios y Gestores de Contenido/2. CMS/images/Pasted image 20261220102814.png",
