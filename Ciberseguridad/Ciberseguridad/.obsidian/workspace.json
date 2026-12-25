@@ -4,24 +4,45 @@
     "type": "split",
     "children": [
       {
-        "id": "34e5a995cc92a6e9",
+        "id": "1aa667c180d244d3",
         "type": "tabs",
         "children": [
           {
-            "id": "c6f71b55e7d4a46b",
+            "id": "6eddcac14e6b18b9",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "500 - Conceptos básicos de explotación/505 - Introducción a Burpsuite.md",
-                "mode": "source",
-                "source": false
+                "file": "600 - Vulnerabilidades WEB/601 - SQL Injection/601.3 - Inyecciones SQL a ciegas.md",
+                "mode": "preview",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "505 - Introducción a Burpsuite"
+              "title": "601.3 - Inyecciones SQL a ciegas"
+            }
+          },
+          {
+            "id": "94893b959e72f69b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "600 - Vulnerabilidades WEB/601 - SQL Injection/601.0 - Scripts/601.01 - Script de inyección basada en condicionales.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "601.01 - Script de inyección basada en condicionales"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -188,16 +209,35 @@
       "bases:Crear nueva base": false
     }
   },
-  "active": "c6f71b55e7d4a46b",
+  "active": "94893b959e72f69b",
   "lastOpenFiles": [
-    "500 - Conceptos básicos de explotación/504 - Enumeración del Sistema (OS-Linux).md",
+    "600 - Vulnerabilidades WEB/601 - SQL Injection/601.3 - Inyecciones SQL a ciegas.md",
+    "600 - Vulnerabilidades WEB/601 - SQL Injection/601.0 - Scripts/601.01 - Script de inyección basada en condicionales.md",
+    "600 - Vulnerabilidades WEB/601 - SQL Injection/601.2 - Realizar la Inyección.md",
+    "600 - Vulnerabilidades WEB/601 - SQL Injection/601.0 - Scripts",
+    "600 - Vulnerabilidades WEB/601 - SQL Injection/images/Pasted image 20261224213113.png",
+    "600 - Vulnerabilidades WEB/601 - SQL Injection/601.1 - ¿Qué es una Inyección SQL?.md",
+    "600 - Vulnerabilidades WEB/601 - SQL Injection/images/Pasted image 20261223211342.png",
+    "600 - Vulnerabilidades WEB/601 - SQL Injection/images",
+    "600 - Vulnerabilidades WEB/601 - SQL Injection/images/Pasted image 20261223204123.png",
+    "500 - Conceptos básicos de explotación/503 - Tipos de explotación (Manual y Automatizada).md",
+    "400 - Enumeración de Servicios y Gestores de Contenido/1. Servicios/401 - Enumeración de FTP.md",
+    "200 - Reconocimiento/204 - Descriptores de Archivos para analizar puertos abiertos.md",
+    "Sin título.md",
+    "Sin título 1.md",
+    "600 - Vulnerabilidades WEB/601 - SQL Injection",
     "500 - Conceptos básicos de explotación/505 - Introducción a Burpsuite.md",
+    "600 - Vulnerabilidades WEB",
+    "500 - Conceptos básicos de explotación/images/Pasted image 20261223095733.png",
+    "500 - Conceptos básicos de explotación/images/Pasted image 20261223095234.png",
+    "500 - Conceptos básicos de explotación/images",
+    "Pasted image 20261223095117.png",
+    "500 - Conceptos básicos de explotación/images/Pasted image 20261223094938.png",
+    "500 - Conceptos básicos de explotación/504 - Enumeración del Sistema (OS-Linux).md",
     "200 - Reconocimiento/211 - Identificación y Validación de la versión del OS.md",
     "200 - Reconocimiento/210 - Google Dorks - Google Hacking.md",
     "200 - Reconocimiento/209 - Enumeración de Archivos de una página web.md",
     "Herramienta.md",
-    "500 - Conceptos básicos de explotación/503 - Tipos de explotación (Manual y Automatizada).md",
-    "Sin título.md",
     "500 - Conceptos básicos de explotación/502 - Tipos de payloads (Staged y Non-Staged).md",
     "500 - Conceptos básicos de explotación/501 - Reverse Shell, Bind Shell y Forward Shell.md",
     "400 - Enumeración de Servicios y Gestores de Contenido/2. CMS/405 - Enumeración de WordPress.md",
@@ -210,31 +250,12 @@
     "100 - Redes/103 - Protocolos Comunes (UDP, TCP).md",
     "100 - Redes/102 - Direcciones MAC.md",
     "100 - Redes/101 - Direcciones IP.md",
-    "200 - Reconocimiento/208 - Identificación de tecnologías de una página web.md",
-    "200 - Reconocimiento/207 - Brechas de Seguridad.md",
-    "200 - Reconocimiento/206 - Enumeración de subdominios.md",
-    "200 - Reconocimiento/205 - Descubrimiento de HOSTS.md",
-    "200 - Reconocimiento/203 - Scripts y categorías para aplicar Reconocimiento.md",
-    "200 - Reconocimiento/202 - Técnicas de evasión de Firewalls.md",
-    "200 - Reconocimiento/201 - Nmap y sus modos de escaneo.md",
     "400 - Enumeración de Servicios y Gestores de Contenido/2. CMS/images/Pasted image 20261220111413.png",
     "400 - Enumeración de Servicios y Gestores de Contenido/2. CMS/images",
     "400 - Enumeración de Servicios y Gestores de Contenido/2. CMS/images/Pasted image 20261220102814.png",
     "400 - Enumeración de Servicios y Gestores de Contenido/2. CMS",
     "400 - Enumeración de Servicios y Gestores de Contenido/1. Servicios",
     "400 - Enumeración de Servicios y Gestores de Contenido",
-    "300 - Docker/images/Pasted image 20261218171221.png",
-    "300 - Docker/images/Pasted image 20261218171209.png",
-    "300 - Docker/images/Pasted image 20261218133546.png",
-    "300 - Docker/images/Pasted image 20261218133208.png",
-    "300 - Docker/images/Pasted image 20261218131431.png",
-    "300 - Docker/images",
-    "300 - Docker",
-    "200 - Reconocimiento",
-    "100 - Redes/images/Pasted image 20261129013249.png",
-    "100 - Redes/images/Pasted image 20261129011306.png",
-    "100 - Redes/images/Pasted image 20261129004231.png",
-    "100 - Redes/images",
-    "100 - Redes"
+    "300 - Docker/images/Pasted image 20261218171221.png"
   ]
 }

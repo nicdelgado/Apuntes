@@ -211,7 +211,7 @@ settings:
     description: Select your preferred accent
     type: class-select
     allowEmpty: false
-    default: ctp-accent-rosewater
+    default: ctp-accent-mauve
     options:
     -
         label: Rosewater
@@ -2600,36 +2600,112 @@ settings:
     collapsed: true
 -
     id: anp-colorful-frame
-    title: "Enable Colorful Frame (WIP)"
+    title: "Enable Colorful Frame"
     type: class-toggle
 -
     id: anp-colorful-frame-icon-toggle-light
-    title: "Invert Icon Colors - Light"
+    title: "Invert Frame Colors - Light"
+    description: Use when the frame color is light in light mode so icons and text on the frame stay readable.
     type: class-toggle
 -
     id: anp-colorful-frame-icon-toggle-dark
-    title: "Invert Icon Colors - Dark"
+    title: "Invert Frame Colors - Dark"
+    description: Use when the frame color is dark in dark mode so icons and text on the frame stay readable.
     type: class-toggle
 -
-    id: anp-colorful-frame-opacity
-    title: Colorful Frame Opacity
-    type: variable-number-slider
-    default: 1
-    min: 0
-    max: 1
-    step: 0.05
--
     id: anp-colorful-frame-color
+    title: Colorful Frame Color
+    description: Select the frame colour. Defaults to Mauve. Can be overridden with a custom color below.
+    type: variable-select
+    default: var(--ctp-mauve)
+    options:
+    -
+        label: Rosewater
+        value: var(--ctp-rosewater)
+    -
+        label: Flamingo
+        value: var(--ctp-flamingo)
+    -
+        label: Pink
+        value: var(--ctp-pink)
+    -
+        label: Mauve
+        value: var(--ctp-mauve)
+    -
+        label: Red
+        value: var(--ctp-red)
+    -
+        label: Maroon
+        value: var(--ctp-maroon)
+    -
+        label: Peach
+        value: var(--ctp-peach)
+    -
+        label: Yellow
+        value: var(--ctp-yellow)
+    -
+        label: Green
+        value: var(--ctp-green)
+    -
+        label: Teal
+        value: var(--ctp-teal)
+    -
+        label: Sky
+        value: var(--ctp-sky)
+    -
+        label: Sapphire
+        value: var(--ctp-sapphire)
+    -
+        label: Blue
+        value: var(--ctp-blue)
+    -
+        label: Lavender
+        value: var(--ctp-lavender)
+    -
+        label: Text
+        value: var(--ctp-text)
+    -
+        label: Subtext 1
+        value: var(--ctp-subtext1)
+    -
+        label: Subtext 0
+        value: var(--ctp-subtext0)
+    -
+        label: Overlay 2
+        value: var(--ctp-overlay2)
+    -
+        label: Overlay 1
+        value: var(--ctp-overlay1)
+    -
+        label: Overlay 0
+        value: var(--ctp-overlay0)
+    -
+        label: Surface 2
+        value: var(--ctp-surface2)
+    -
+        label: Surface 1
+        value: var(--ctp-surface1)
+    -
+        label: Surface 0
+        value: var(--ctp-surface0)
+    -
+        label: Base
+        value: var(--ctp-base)
+    -
+        label: Mantle
+        value: var(--ctp-mantle)
+    -
+        label: Crust
+        value: var(--ctp-crust)
+-
+    id: anp-colorful-frame-color-custom
     title: Custom Colorful Frame Color
+    description: Overrides the selected Catppuccin color. Leave empty to use the dropdown value.
     type: variable-themed-color
     format: "rgb-values"
     opacity: false
     default-light: '#'
     default-dark: '#'
-    alt-format:
-    -
-        id: anp-colorful-frame-color-hsl
-        format: "hsl-values"
 
 # Workspace :: File Browser
 
@@ -6987,6 +7063,11 @@ Support me: https://buymeacoffee.com/AnubisNekhet
   --text-highlight-bg: rgba(var(--anp-highlight-color, var(--ctp-yellow)), 0.2);
 }
 
+.markdown-rendered mark,
+.cm-s-obsidian span.cm-highlight {
+  border-radius: 3px;
+}
+
 .markdown-rendered .internal-link:hover, .markdown-rendered .internal-link:active, .markdown-rendered .internal-link.is-unresolved:hover, .markdown-rendered .internal-link.is-unresolved {
   text-decoration-line: none;
 }
@@ -8654,7 +8735,8 @@ None of the original code was used, and was written from scratch.
 body {
   --colorful-icon-color: var(--background-secondary);
   --colorful-icon-color-alt: var(--background-secondary-alt);
-  --colorful-frame-color: rgba(var(--anp-colorful-frame-color, var(--ctp-accent)), var(--anp-colorful-frame-opacity, 1));
+  --anp-colorful-frame-color-resolved: var(--anp-colorful-frame-color-custom, var(--anp-colorful-frame-color, var(--ctp-accent)));
+  --colorful-frame-color: rgb(var(--anp-colorful-frame-color-resolved));
 }
 
 body.anp-colorful-frame-icon-toggle-light.theme-light,
@@ -8678,8 +8760,8 @@ body.anp-colorful-frame-icon-toggle-dark.theme-dark {
   border-radius: 0 var(--radius-m) var(--radius-m) 0;
 }
 .anp-colorful-frame.anuppuccin-accent-toggle.anp-colorful-frame:not(.anp-card-layout, .anp-border-layout) .mod-top .workspace-tab-header-container, .anp-colorful-frame.anuppuccin-accent-toggle.anp-colorful-frame.anp-card-layout, .anp-colorful-frame.anuppuccin-accent-toggle.anp-colorful-frame.anp-card-layout .workspace-tabs.mod-top, .anp-colorful-frame.anuppuccin-accent-toggle.anp-colorful-frame.anp-card-layout .sidebar-toggle-button {
-  --tab-container-background: rgba(var(--anp-colorful-frame-color, var(--ctp-accent)), var(--anp-colorful-frame-opacity, 1));
-  --titlebar-background: rgba(var(--anp-colorful-frame-color, var(--ctp-accent)), var(--anp-colorful-frame-opacity, 1));
+  --tab-container-background: rgb(var(--anp-colorful-frame-color-resolved));
+  --titlebar-background: rgb(var(--anp-colorful-frame-color-resolved));
 }
 .anp-colorful-frame.anuppuccin-accent-toggle.anp-colorful-frame.anp-card-layout .prompt {
   --background-modifier-hover: rgba(var(--ctp-text), 0.075) ;
@@ -8699,8 +8781,8 @@ body.anp-colorful-frame-icon-toggle-dark.theme-dark {
   color: var(--color-accent);
 }
 .anp-colorful-frame:not(.anp-card-layout, .anp-border-layout) .mod-top .workspace-tab-header-container, .anp-colorful-frame.anp-colorful-frame.anp-card-layout, .anp-colorful-frame.anp-colorful-frame.anp-card-layout .workspace-tabs.mod-top, .anp-colorful-frame.anp-colorful-frame.anp-card-layout .sidebar-toggle-button {
-  --tab-container-background: hsla(var(--anp-colorful-frame-color-hsl, var(--color-accent-hsl)), var(--anp-colorful-frame-opacity, 1));
-  --titlebar-background: hsla(var(--anp-colorful-frame-color-hsl, var(--color-accent-hsl)), var(--anp-colorful-frame-opacity, 1));
+  --tab-container-background: rgb(var(--anp-colorful-frame-color-resolved));
+  --titlebar-background: rgb(var(--anp-colorful-frame-color-resolved));
 }
 .anp-colorful-frame.anp-card-layout {
   --divider-color-hover: var(--background-secondary-alt);
@@ -8823,7 +8905,7 @@ body.anp-colorful-frame-icon-toggle-dark.theme-dark {
 
 .anp-colorful-frame:not(.anp-card-layout, .anp-border-layout).anp-mini-tab-toggle.is-focused .mod-active.mod-top .workspace-tab-header.is-active .workspace-tab-header-inner-icon,
 .anp-colorful-frame:not(.anp-card-layout, .anp-border-layout).anp-mini-tab-toggle.is-focused .mod-active.mod-top .workspace-tab-header.is-active .workspace-tab-header-inner-title {
-  color: var(--background-primary);
+  color: var(--colorful-icon-color-alt);
 }
 
 .anp-colorful-frame.mod-macos .sidebar-toggle-button.mod-right {
@@ -8980,10 +9062,10 @@ body.anp-colorful-frame .workspace-split .workspace-tab-header-container .worksp
 }
 
 .anp-colorful-frame {
-  --titlebar-background: rgba(var(--anp-colorful-frame-color, var(--ctp-accent)), var(--anp-colorful-frame-opacity, 1));
-  --titlebar-background-focused: rgba(var(--anp-colorful-frame-color, var(--ctp-accent)), var(--anp-colorful-frame-opacity, 1));
-  --titlebar-text-color: var(--background-primary);
-  --titlebar-text-color-focused: var(--background-secondary-alt);
+  --titlebar-background: rgb(var(--anp-colorful-frame-color-resolved));
+  --titlebar-background-focused: rgb(var(--anp-colorful-frame-color-resolved));
+  --titlebar-text-color: var(--colorful-icon-color);
+  --titlebar-text-color-focused: var(--colorful-icon-color-alt);
 }
 
 .anp-colorful-frame.is-frameless:not(.is-hidden-frameless) .sidebar-toggle-button.mod-right,
@@ -9015,6 +9097,13 @@ body.anp-colorful-frame.anp-border-layout .workspace-ribbon .clickable-icon:hove
 body.anp-colorful-frame.anp-border-layout .workspace-ribbon .clickable-icon:active {
   background-color: rgba(var(--ctp-crust), 0.3);
 }
+body.anp-colorful-frame.anp-border-layout .workspace-tabs.mod-top .workspace-tab-header-container {
+  --tab-text-color: var(--colorful-icon-color-alt);
+  --tab-text-color-focused: var(--colorful-icon-color-alt);
+  --tab-text-color-focused-active-current: var(--colorful-icon-color-alt);
+  --icon-color: var(--colorful-icon-color-alt);
+  --icon-color-hover: var(--colorful-icon-color);
+}
 body.anp-colorful-frame.anp-border-layout .workspace-tabs.mod-top .workspace-tab-header-container .clickable-icon {
   --icon-color: var(--colorful-icon-color);
   --icon-color-hover: var(--colorful-icon-color-alt);
@@ -9027,7 +9116,15 @@ body.anp-colorful-frame.anp-border-layout .workspace-tabs.mod-top .workspace-tab
 body.anp-colorful-frame.anp-border-layout .workspace-tabs.mod-top .workspace-tab-header-container .clickable-icon:active {
   background-color: rgba(var(--ctp-crust), 0.3);
 }
+body.anp-colorful-frame.anp-border-layout .workspace-tabs.mod-top .workspace-tab-header.is-active,
+body.anp-colorful-frame.anp-border-layout .workspace-tabs.mod-top .workspace-tab-header.is-active .workspace-tab-header-inner-close-button {
+  --tab-text-color-focused: var(--text-faint);
+  --tab-text-color-focused-active-current: var(--text-normal);
+}
 body.anp-colorful-frame.anp-border-layout .workspace-split.mod-right-split .workspace-tabs.mod-top > .workspace-tab-header-container, body.anp-colorful-frame.anp-border-layout .workspace-split.mod-left-split .workspace-tabs.mod-top > .workspace-tab-header-container {
+  --tab-text-color: var(--colorful-icon-color-alt);
+  --tab-text-color-focused: var(--colorful-icon-color-alt);
+  --tab-text-color-focused-active-current: var(--colorful-icon-color-alt);
   --icon-color: var(--colorful-icon-color);
   --icon-color-hover: var(--colorful-icon-color-alt);
   --icon-color-active: var(--colorful-icon-color-alt);
@@ -9050,11 +9147,15 @@ body.anp-colorful-frame.anp-border-layout .workspace-split.mod-right-split .work
 body.anp-colorful-frame.anp-border-layout .workspace-split.mod-left-split .workspace-tabs.mod-top > .workspace-tab-header-container .is-focused .mod-active .workspace-tab-header.is-active .workspace-tab-header-inner-title {
   color: var(--colorful-icon-color);
 }
+body.anp-colorful-frame.anp-border-layout .workspace-split.mod-right-split .workspace-tabs.mod-top > .workspace-tab-header-container .workspace-tab-header.is-active .workspace-tab-header-inner-close-button, body.anp-colorful-frame.anp-border-layout .workspace-split.mod-left-split .workspace-tabs.mod-top > .workspace-tab-header-container .workspace-tab-header.is-active .workspace-tab-header-inner-close-button {
+  --tab-text-color-focused: var(--text-faint);
+  --tab-text-color-focused-active-current: var(--text-normal);
+}
 body.anp-colorful-frame.anp-border-layout.anp-mini-tab-toggle .workspace-tabs.mod-top .workspace-tab-header-inner-title,
 body.anp-colorful-frame.anp-border-layout.anp-mini-tab-toggle .workspace-tabs.mod-top .workspace-tab-header-status-container,
 body.anp-colorful-frame.anp-border-layout.anp-mini-tab-toggle .workspace-tabs.mod-top .workspace-tab-header-inner-close-button,
 body.anp-colorful-frame.anp-border-layout.anp-mini-tab-toggle .workspace-tabs.mod-top .workspace-tab-header-inner-icon {
-  color: var(--background-primary);
+  color: var(--colorful-icon-color-alt);
 }
 
 /*------------CUSTOM CHECKBOXES-----------*/

@@ -1,4 +1,4 @@
-[[reconocimiento]] [[puertos]] [[scripting]]
+#reconocimiento #puertos #scripts
 
 Existe una alternativa para realizar un escaneo de puertos, la cual es **crear un script en Bash el cual emple descriptores de archivos para poder realizar un escaneo de todos los puertos de una IP dada**, este script se vería de la siguiente manera:
 ```bash
