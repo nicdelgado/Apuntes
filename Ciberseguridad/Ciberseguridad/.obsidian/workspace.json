@@ -4,33 +4,16 @@
     "type": "split",
     "children": [
       {
-        "id": "1aa667c180d244d3",
+        "id": "1ecb169a93e77c97",
         "type": "tabs",
         "children": [
           {
-            "id": "6eddcac14e6b18b9",
+            "id": "845f7c077d927422",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "600 - Vulnerabilidades WEB/601 - SQL Injection/601.3 - Inyecciones SQL a ciegas.md",
-                "mode": "preview",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "601.3 - Inyecciones SQL a ciegas"
-            }
-          },
-          {
-            "id": "94893b959e72f69b",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "600 - Vulnerabilidades WEB/601 - SQL Injection/601.0 - Scripts/601.01 - Script de inyección basada en condicionales.md",
+                "file": "600 - Vulnerabilidades WEB/602 - Cross-site Scripting XSS/602.2 - Explotación de un XSS.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -38,11 +21,10 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "601.01 - Script de inyección basada en condicionales"
+              "title": "602.2 - Explotación de un XSS"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -120,7 +102,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "500 - Conceptos básicos de explotación/505 - Introducción a Burpsuite.md",
+                "file": "600 - Vulnerabilidades WEB/602 - Cross-site Scripting XSS/602.2 - Explotación de un XSS.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -139,7 +121,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "500 - Conceptos básicos de explotación/505 - Introducción a Burpsuite.md",
+                "file": "600 - Vulnerabilidades WEB/602 - Cross-site Scripting XSS/602.2 - Explotación de un XSS.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -182,7 +164,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "500 - Conceptos básicos de explotación/505 - Introducción a Burpsuite.md",
+                "file": "600 - Vulnerabilidades WEB/602 - Cross-site Scripting XSS/602.2 - Explotación de un XSS.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -209,14 +191,18 @@
       "bases:Crear nueva base": false
     }
   },
-  "active": "94893b959e72f69b",
+  "active": "845f7c077d927422",
   "lastOpenFiles": [
     "600 - Vulnerabilidades WEB/601 - SQL Injection/601.3 - Inyecciones SQL a ciegas.md",
-    "600 - Vulnerabilidades WEB/601 - SQL Injection/601.0 - Scripts/601.01 - Script de inyección basada en condicionales.md",
+    "600 - Vulnerabilidades WEB/602 - Cross-site Scripting XSS/602.2 - Explotación de un XSS.md",
+    "600 - Vulnerabilidades WEB/602 - Cross-site Scripting XSS/602.1 - ¿Qué es un XSS?.md",
     "600 - Vulnerabilidades WEB/601 - SQL Injection/601.2 - Realizar la Inyección.md",
+    "600 - Vulnerabilidades WEB/601 - SQL Injection/601.1 - ¿Qué es una Inyección SQL?.md",
+    "600 - Vulnerabilidades WEB/601 - SQL Injection/601.0 - Scripts/601.01 - Script de inyección basada en condicionales.md",
+    "600 - Vulnerabilidades WEB/601 - SQL Injection/601.0 - Scripts/601.02 - Script de inyección SQL basada en tiempo.md",
+    "600 - Vulnerabilidades WEB/602 - Cross-site Scripting XSS",
     "600 - Vulnerabilidades WEB/601 - SQL Injection/601.0 - Scripts",
     "600 - Vulnerabilidades WEB/601 - SQL Injection/images/Pasted image 20261224213113.png",
-    "600 - Vulnerabilidades WEB/601 - SQL Injection/601.1 - ¿Qué es una Inyección SQL?.md",
     "600 - Vulnerabilidades WEB/601 - SQL Injection/images/Pasted image 20261223211342.png",
     "600 - Vulnerabilidades WEB/601 - SQL Injection/images",
     "600 - Vulnerabilidades WEB/601 - SQL Injection/images/Pasted image 20261223204123.png",
@@ -247,15 +233,11 @@
     "400 - Enumeración de Servicios y Gestores de Contenido/2. CMS/407 - Enumeración de Drupal.md",
     "100 - Redes/105 - Subnetting.md",
     "100 - Redes/104 - Modelo OSI.md",
-    "100 - Redes/103 - Protocolos Comunes (UDP, TCP).md",
-    "100 - Redes/102 - Direcciones MAC.md",
-    "100 - Redes/101 - Direcciones IP.md",
     "400 - Enumeración de Servicios y Gestores de Contenido/2. CMS/images/Pasted image 20261220111413.png",
     "400 - Enumeración de Servicios y Gestores de Contenido/2. CMS/images",
     "400 - Enumeración de Servicios y Gestores de Contenido/2. CMS/images/Pasted image 20261220102814.png",
     "400 - Enumeración de Servicios y Gestores de Contenido/2. CMS",
     "400 - Enumeración de Servicios y Gestores de Contenido/1. Servicios",
-    "400 - Enumeración de Servicios y Gestores de Contenido",
     "300 - Docker/images/Pasted image 20261218171221.png"
   ]
 }

@@ -1,8 +1,10 @@
 {
   "showRibbon": false,
-  "cssTheme": "Obsidian gruvbox",
+  "cssTheme": "Material Gruvbox",
   "interfaceFontFamily": "Cartograph CF",
   "textFontFamily": "Cartograph CF",
   "theme": "obsidian",
-  "accentColor": ""
+  "accentColor": "",
+  "baseFontSizeAction": false,
+  "nativeMenus": false
 }
