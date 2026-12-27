@@ -4,6 +4,6 @@
   "alwaysUpdateLinks": true,
   "foldHeading": true,
   "strictLineBreaks": false,
-  "rightToLeft": true,
+  "rightToLeft": false,
   "showInlineTitle": true
 }

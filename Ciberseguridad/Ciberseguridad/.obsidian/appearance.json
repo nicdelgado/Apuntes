@@ -1,9 +1,9 @@
 {
   "showRibbon": false,
-  "cssTheme": "Material Gruvbox",
+  "cssTheme": "Minimal",
   "interfaceFontFamily": "Cartograph CF",
   "textFontFamily": "Cartograph CF",
-  "theme": "obsidian",
+  "theme": "moonstone",
   "accentColor": "",
   "baseFontSizeAction": false,
   "nativeMenus": false
