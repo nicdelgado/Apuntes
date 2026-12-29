@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "600 - Vulnerabilidades WEB/603 - XML External Entity Injection (XXe)/603.1 - ¿Qué es un XXE?.md",
+                "file": "600 - Vulnerabilidades WEB/604 - Local File Inclusion (LFI)/604.4 - Filter Chains.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "603.1 - ¿Qué es un XXE?"
+              "title": "604.4 - Filter Chains"
             }
           }
         ]
@@ -193,13 +193,31 @@
   },
   "active": "845f7c077d927422",
   "lastOpenFiles": [
+    "500 - Conceptos básicos de explotación/501 - Reverse Shell, Bind Shell y Forward Shell.md",
+    "600 - Vulnerabilidades WEB/604 - Local File Inclusion (LFI)/604.4 - Filter Chains.md",
+    "600 - Vulnerabilidades WEB/604 - Local File Inclusion (LFI)/images/Pasted image 20261229001105.png",
+    "600 - Vulnerabilidades WEB/604 - Local File Inclusion (LFI)/images/Pasted image 20261229001048.png",
+    "600 - Vulnerabilidades WEB/604 - Local File Inclusion (LFI)/images/Pasted image 20261228233318.png",
+    "600 - Vulnerabilidades WEB/604 - Local File Inclusion (LFI)/images/Pasted image 20261228221514.png",
+    "600 - Vulnerabilidades WEB/604 - Local File Inclusion (LFI)/604.1 - ¿Qué es un LFI?.md",
+    "600 - Vulnerabilidades WEB/604 - Local File Inclusion (LFI)/604.3 - Empleo de Wrappers para la explotación de un LFI.md",
+    "600 - Vulnerabilidades WEB/604 - Local File Inclusion (LFI)/604.2 - Explotación de un LFI.md",
+    "600 - Vulnerabilidades WEB/604 - Local File Inclusion (LFI)/images/Pasted image 20261228220837.png",
+    "600 - Vulnerabilidades WEB/604 - Local File Inclusion (LFI)/images",
+    "600 - Vulnerabilidades WEB/604 - Local File Inclusion (LFI)/images/Pasted image 20261228215250.png",
     "600 - Vulnerabilidades WEB/603 - XML External Entity Injection (XXe)/603.2 - Explotación de un XXE.md",
+    "600 - Vulnerabilidades WEB/603 - XML External Entity Injection (XXe)/603.1 - ¿Qué es un XXE?.md",
+    "600 - Vulnerabilidades WEB/602 - Cross-site Scripting XSS/602.1 - ¿Qué es un XSS?.md",
+    "600 - Vulnerabilidades WEB/604 - Local File Inclusion (LFI)",
+    "600 - Vulnerabilidades WEB/602 - Cross-site Scripting XSS/602.2 - Explotación de un XSS.md",
+    "600 - Vulnerabilidades WEB/601 - SQL Injection/601.3 - Inyecciones SQL a ciegas.md",
+    "600 - Vulnerabilidades WEB/601 - SQL Injection/601.0 - Scripts/601.02 - Script de inyección SQL basada en tiempo.md",
+    "600 - Vulnerabilidades WEB/601 - SQL Injection/601.0 - Scripts/601.01 - Script de inyección basada en condicionales.md",
+    "600 - Vulnerabilidades WEB/601 - SQL Injection/601.2 - Realizar la Inyección.md",
+    "600 - Vulnerabilidades WEB/601 - SQL Injection/601.1 - ¿Qué es una Inyección SQL?.md",
     "100 - Redes/103 - Protocolos Comunes (UDP, TCP).md",
     "100 - Redes/101 - Direcciones IP.md",
     "100 - Redes/102 - Direcciones MAC.md",
-    "600 - Vulnerabilidades WEB/603 - XML External Entity Injection (XXe)/603.1 - ¿Qué es un XXE?.md",
-    "600 - Vulnerabilidades WEB/602 - Cross-site Scripting XSS/602.2 - Explotación de un XSS.md",
-    "600 - Vulnerabilidades WEB/602 - Cross-site Scripting XSS/602.1 - ¿Qué es un XSS?.md",
     "600 - Vulnerabilidades WEB/603 - XML External Entity Injection (XXe)",
     "200 - Reconocimiento/205 - Descubrimiento de HOSTS.md",
     "200 - Reconocimiento/207 - Brechas de Seguridad.md",
@@ -209,11 +227,6 @@
     "200 - Reconocimiento/201 - Nmap y sus modos de escaneo.md",
     "200 - Reconocimiento/204 - Descriptores de Archivos para analizar puertos abiertos.md",
     "100 - Redes/104 - Modelo OSI.md",
-    "600 - Vulnerabilidades WEB/601 - SQL Injection/601.0 - Scripts/601.01 - Script de inyección basada en condicionales.md",
-    "600 - Vulnerabilidades WEB/601 - SQL Injection/601.0 - Scripts/601.02 - Script de inyección SQL basada en tiempo.md",
-    "600 - Vulnerabilidades WEB/601 - SQL Injection/601.3 - Inyecciones SQL a ciegas.md",
-    "600 - Vulnerabilidades WEB/601 - SQL Injection/601.2 - Realizar la Inyección.md",
-    "600 - Vulnerabilidades WEB/601 - SQL Injection/601.1 - ¿Qué es una Inyección SQL?.md",
     "600 - Vulnerabilidades WEB/602 - Cross-site Scripting XSS",
     "600 - Vulnerabilidades WEB/601 - SQL Injection/601.0 - Scripts",
     "600 - Vulnerabilidades WEB/601 - SQL Injection/images/Pasted image 20261224213113.png",
@@ -221,23 +234,10 @@
     "600 - Vulnerabilidades WEB/601 - SQL Injection/images",
     "600 - Vulnerabilidades WEB/601 - SQL Injection/images/Pasted image 20261223204123.png",
     "500 - Conceptos básicos de explotación/503 - Tipos de explotación (Manual y Automatizada).md",
-    "400 - Enumeración de Servicios y Gestores de Contenido/1. Servicios/401 - Enumeración de FTP.md",
-    "Sin título.md",
-    "Sin título 1.md",
     "600 - Vulnerabilidades WEB/601 - SQL Injection",
-    "500 - Conceptos básicos de explotación/505 - Introducción a Burpsuite.md",
     "600 - Vulnerabilidades WEB",
     "500 - Conceptos básicos de explotación/images/Pasted image 20261223095733.png",
-    "500 - Conceptos básicos de explotación/images/Pasted image 20261223095234.png",
     "500 - Conceptos básicos de explotación/images",
-    "Pasted image 20261223095117.png",
-    "500 - Conceptos básicos de explotación/images/Pasted image 20261223094938.png",
-    "500 - Conceptos básicos de explotación/504 - Enumeración del Sistema (OS-Linux).md",
-    "500 - Conceptos básicos de explotación",
-    "400 - Enumeración de Servicios y Gestores de Contenido/2. CMS/images/Pasted image 20261220111413.png",
-    "400 - Enumeración de Servicios y Gestores de Contenido/2. CMS/images",
-    "400 - Enumeración de Servicios y Gestores de Contenido/2. CMS/images/Pasted image 20261220102814.png",
-    "400 - Enumeración de Servicios y Gestores de Contenido/2. CMS",
-    "300 - Docker/images/Pasted image 20261218171221.png"
+    "500 - Conceptos básicos de explotación"
   ]
 }
